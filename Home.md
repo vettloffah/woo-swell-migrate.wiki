@@ -1,8 +1,9 @@
+For documentation, view the [README](https://github.com/vettloffah/woo-swell-migrate#readme).
+
 ### Roadmap
 Coming in the future:
 - Add `orders` migration
 - Add features to import `products` and other objects using `/:batch` endpoint to speed things up for large data sets.
-
 
 ### Release notes:
 
