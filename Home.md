@@ -8,23 +8,23 @@ For documentation, view the [README](https://github.com/vettloffah/woo-swell-mig
 ### Changelog:
 
 #### V 1.2.3 - May 15 2022
-**Changed**
+Changed
 - Moved methods into separate files in ./src/methods to make reading and managing code easier.
 
-**Fixed**
+Fixed
 - `migrateCustomers` and `migrateOrders` calling the correct number of pages of records.
 
 #### V 1.2.0 - May 14 2022
-**Added**
+Added
 - Added order migrating features.
-*Changed*
+Changed
 - Increased API calls to 100 records per page by default.
 
 #### V 1.1.0 - May 12 2022
-**Added**
+Added
 - Added customers / accounts migrating features.
 
-**Fixed**
+Fixed
 - Calculate accurate total pagination pages count from swell in `getAllPagesSwell()`.
 - Product create / update now correctly setting `stock_level` property.
 
