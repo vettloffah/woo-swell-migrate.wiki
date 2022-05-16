@@ -2,6 +2,8 @@ For documentation, view the [README](https://github.com/vettloffah/woo-swell-mig
 
 ### Roadmap
 - Add features to import `products` and `categories` using `/:batch` endpoint to speed things up for large data sets.
+
+Not planned but would be a good way for someone to contribute to the project:
 - Migrate shipment records and tie them to orders.
 - Support for migrating subscriptions.
 
